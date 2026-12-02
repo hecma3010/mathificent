@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import { Link } from "react-router";
 import { randInt } from "../helpers/helpers.js";
 import Equation from "./Equation.jsx";
@@ -89,6 +89,15 @@ function Game({ operation, maxNumber }) {
     setScore(0);
     newQuestion();
   }
+
+  // Effects
+  useEffect(() => {
+    const originalTitle = document.title;
+    document.title = `Score: ${score} | Mathificent`;
+    return () => {
+      document.title = originalTitle;
+    };
+  }, [score]);
 
   // Logic and returns
   if (!answered && checkAnswer(userAnswer)) {
