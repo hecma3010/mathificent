@@ -6,6 +6,7 @@ import Score from "./Score.jsx";
 import Timer from "./Timer.jsx";
 import NumberButton from "./NumberButton.jsx";
 import ClearButton from "./ClearButton.jsx";
+import Keyboard from "./Keyboard.jsx";
 import "./Game.css";
 
 function Game({ operation, maxNumber }) {
@@ -135,6 +136,7 @@ function Game({ operation, maxNumber }) {
           {numberButtons}
           <ClearButton handleClick={setUserAnswer} />
         </div>
+        <Keyboard setUserAnswer={setUserAnswer} />
       </div>
     </main>
   );
