@@ -145,8 +145,8 @@ function Game({ operation, maxNumber }) {
           {numberButtons}
           <ClearButton handleClick={setUserAnswer} />
         </div>
-        <Keyboard setUserAnswer={setUserAnswer} />
       </div>
+      <Keyboard setUserAnswer={setUserAnswer} />
     </main>
   );
 }

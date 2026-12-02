@@ -1,4 +1,5 @@
 import { useEffect } from "react";
+
 function Timer({ timeLeft, setTimeLeft }) {
   useEffect(() => {
     const timer = setInterval(() => {

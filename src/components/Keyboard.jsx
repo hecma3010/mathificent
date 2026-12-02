@@ -19,6 +19,7 @@ function Keyboard({ setUserAnswer }) {
     window.addEventListener("keyup", handleKeyUp);
     return () => window.removeEventListener("keyup", handleKeyUp);
   }, [setUserAnswer]);
+
   return null;
 }
 
